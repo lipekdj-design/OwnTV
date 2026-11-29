@@ -872,6 +872,12 @@
 2	technical	app/src/main/java/tv/own/owntv/features/update/UpdateDialog.kt	**
 2	technical	app/src/main/java/tv/own/owntv/features/update/UpdateDialog.kt	-
 2	technical	app/src/main/java/tv/own/owntv/features/update/UpdateDialog.kt	•
+1	log	app/src/main/java/tv/own/owntv/hub/AutoClean.kt	AutoClean
+1	log	app/src/main/java/tv/own/owntv/hub/AutoClean.kt	clean resync sourceId=${source.id}
+1	technical	app/src/main/java/tv/own/owntv/hub/AutoClean.kt	dropz-auto-clean
+1	technical	app/src/main/java/tv/own/owntv/hub/AutoClean.kt	dropz_auto_clean
+1	log	app/src/main/java/tv/own/owntv/hub/AutoClean.kt	playing, trying again later
+1	log	app/src/main/java/tv/own/owntv/hub/AutoClean.kt	schedule failed
 1	protocol	app/src/main/java/tv/own/owntv/hub/CameraLinks.kt	",
 1	protocol	app/src/main/java/tv/own/owntv/hub/CameraLinks.kt	#
 1	protocol	app/src/main/java/tv/own/owntv/hub/CameraLinks.kt	#EXTINF:-1
@@ -888,6 +894,26 @@
 1	log	app/src/main/java/tv/own/owntv/hub/CameraLinks.kt	release active playlist failed
 1	uri	app/src/main/java/tv/own/owntv/hub/CameraLinks.kt	setup
 1	uri	app/src/main/java/tv/own/owntv/hub/CameraLinks.kt	url
+2	technical	app/src/main/java/tv/own/owntv/hub/DropzUpdater.kt	DROPZ-TV
+1	file-path	app/src/main/java/tv/own/owntv/hub/DropzUpdater.kt	DROPZ-TV.apk
+1	file-path	app/src/main/java/tv/own/owntv/hub/DropzUpdater.kt	DROPZ-TV.txt
+1	log	app/src/main/java/tv/own/owntv/hub/DropzUpdater.kt	DropzUpdater
+2	protocol	app/src/main/java/tv/own/owntv/hub/DropzUpdater.kt	User-Agent
+1	log	app/src/main/java/tv/own/owntv/hub/DropzUpdater.kt	confirm failed
+1	technical	app/src/main/java/tv/own/owntv/hub/DropzUpdater.kt	dev
+1	technical	app/src/main/java/tv/own/owntv/hub/DropzUpdater.kt	dropz-update
+1	preference-key	app/src/main/java/tv/own/owntv/hub/DropzUpdater.kt	dropz_tv
+1	url	app/src/main/java/tv/own/owntv/hub/DropzUpdater.kt	https://github.com/lipekdj-design/OwnTV/releases/download/dropz-tv-latest/
+1	log	app/src/main/java/tv/own/owntv/hub/DropzUpdater.kt	install status=$status ${intent.getStringExtra(PackageInstaller.EXTRA_STATUS_MESSAGE)}
+1	log	app/src/main/java/tv/own/owntv/hub/DropzUpdater.kt	new build $latest (this one ${BuildConfig.DROPZ_BUILD})
+1	log	app/src/main/java/tv/own/owntv/hub/DropzUpdater.kt	not enough space
+1	technical	app/src/main/java/tv/own/owntv/hub/DropzUpdater.kt	tv.own.owntv.DROPZ_UPDATE_STATUS
+1	file-path	app/src/main/java/tv/own/owntv/hub/DropzUpdater.kt	update
+1	log	app/src/main/java/tv/own/owntv/hub/DropzUpdater.kt	update failed
+1	preference-key	app/src/main/java/tv/own/owntv/hub/DropzUpdater.kt	update_checked_at
+1	preference-key	app/src/main/java/tv/own/owntv/hub/DropzUpdater.kt	update_declined
+1	preference-key	app/src/main/java/tv/own/owntv/hub/DropzUpdater.kt	update_declined_at
+1	log	app/src/main/java/tv/own/owntv/hub/DropzUpdater.kt	updated
 1	log	app/src/main/java/tv/own/owntv/hub/HomeHubProvider.kt	HomeHub
 1	uri	app/src/main/java/tv/own/owntv/hub/HomeHubProvider.kt	continue
 1	uri	app/src/main/java/tv/own/owntv/hub/HomeHubProvider.kt	favorites

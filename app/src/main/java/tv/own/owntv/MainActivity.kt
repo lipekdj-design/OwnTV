@@ -205,6 +205,11 @@ open class MainActivity : ComponentActivity() {
         lifecycleScope.launch { tv.own.owntv.hub.CameraLinks.releaseActivePlaylist(applicationContext) }
         // DROPZ TV: a newer playlist set up from afar is applied on every start.
         lifecycleScope.launch { tv.own.owntv.hub.RemoteConfig.checkOnStart(applicationContext) }
+        // DROPZ TV updates itself (system asks once, with an Instalar button); never while playing.
+        lifecycleScope.launch {
+            kotlinx.coroutines.delay(20_000)
+            tv.own.owntv.hub.DropzUpdater.checkOnStart(applicationContext)
+        }
         val splashDeadline = SystemClock.uptimeMillis() + SPLASH_TIMEOUT_MS
         splash.setKeepOnScreenCondition { !contentReady && SystemClock.uptimeMillis() < splashDeadline }
         pendingDeepLink = LauncherDeepLink.parse(intent.data)

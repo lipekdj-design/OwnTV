@@ -146,6 +146,8 @@ class OwnTVApp : Application(), SingletonImageLoader.Factory, androidx.work.Conf
                 }
             }
         }
+        // DROPZ TV: the clean resync (removes titles the provider renumbered) runs by itself twice a day.
+        tv.own.owntv.hub.AutoCleanWorker.schedule(this)
         // Sports: core decides from Auto rebuild whether the stored board is due ("on every app start",
         // or older than the chosen hours). It reads one small file and touches no database.
         appScope.launch {

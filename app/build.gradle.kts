@@ -90,6 +90,10 @@ android {
             ?: ""
         buildConfigField("String", "TMDB_EDGE_KEY", "\"${edgeKey.replace("\\", "\\\\").replace("\"", "\\\"")}\"")
 
+        // DROPZ TV: the build's short commit, compared with DROPZ-TV.txt of the rolling release so the
+        // app knows when a newer build exists. Local builds say "dev" and never update themselves.
+        buildConfigField("String", "DROPZ_BUILD", "\"${(System.getenv("GITHUB_SHA") ?: "dev").take(7)}\"")
+
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
